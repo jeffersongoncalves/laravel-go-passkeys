@@ -1,5 +1,9 @@
 # Laravel Go Passkeys
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-passkeys?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-passkeys/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-passkeys/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-passkeys/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-passkeys?style=flat-square)](LICENSE.md)
+
 Passkeys (WebAuthn credentials) for a [Laravel for Go](https://go.laravel.com) app: users register them and sign in with them, passwordless or as a second factor. The package keeps a `passkeys` table, runs the registration and login ceremonies with their single-use challenge in the session, and tracks the sign count and last use.
 
 Go take on [spatie/laravel-passkeys](https://github.com/spatie/laravel-passkeys), the base of [filament-multifactor-passkeys](https://github.com/jeffersongoncalves/filament-multifactor-passkeys). The ceremonies are verified by [go-webauthn](https://github.com/go-webauthn/webauthn).
