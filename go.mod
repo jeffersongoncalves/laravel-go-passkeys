@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/descope/virtualwebauthn v1.0.5
 	github.com/go-webauthn/webauthn v0.18.2
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 )
 
 require (
